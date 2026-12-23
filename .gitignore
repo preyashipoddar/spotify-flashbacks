@@ -1,0 +1,9 @@
+# Listening data stays private: never commit it
+*.csv.gz
+*.tsv
+*.tsv.gz
+*.json
+*.mmdb
+*.mmdb.gz
+__pycache__/
+.ipynb_checkpoints/

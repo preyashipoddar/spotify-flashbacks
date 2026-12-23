@@ -1,0 +1,5 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+maxminddb  # only for scripts/clean_spotify_with_region.py
